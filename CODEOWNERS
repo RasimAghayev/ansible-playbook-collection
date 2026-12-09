@@ -1,0 +1,29 @@
+# CODEOWNERS
+
+# Global owners
+* @RasimAghayev
+
+# Playbooks
+playbooks/ @RasimAghayev
+
+# Roles
+roles/ @RasimAghayev
+
+# Collections
+collections/ @RasimAghayev
+
+# Tests
+molecule/ @RasimAghayev
+tests/ @RasimAghayev
+
+# Documentation
+README.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+
+# Security
+SECURITY.md @RasimAghayev
